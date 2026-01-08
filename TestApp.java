@@ -4,7 +4,6 @@ public class TestApp {
         float b = 12.5f;
 
         System.out.println("Сума: " + (a + b));
-        System.out.println("Master branch update by Ivanchenko");
+        System.out.println("Resolved merge conflict by Ivanchenko");
     }
 }
-

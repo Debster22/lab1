@@ -3,7 +3,8 @@ public class TestApp {
         float a = 10;
         float b = 12.5f;
 
-        System.out.println("Результат: " + (a + b));
-        System.out.println("GIT test application - feature branch update by Ivanchenko");
+        System.out.println("Сума: " + (a + b));
+        System.out.println("Master branch update by Ivanchenko");
     }
 }
+
